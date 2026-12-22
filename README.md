@@ -15,7 +15,7 @@ Operations, portfolio governance, and applied AI workflow builder based in **Tal
   - **Auditability & Drift Monitoring:** Tracks immutable decision logs, subgroup false-positive/false-negative parity, transliteration drift, and reproducible model/threshold versions.
 
 ### 2. Käsiraamat — Interactive Prototype
-- **Artifact:** [Lovable Interactive Prototype (Access-Protected)](https://diiip.lovable.app/kasiraamat)
+- **Artifact:** [Lovable Interactive Prototype (Access-Protected)](https://diiip.lovable.app/kasiraamat) (Password: Mnr2026)
 - **Profile Repo:** [gjangianies-2027/Gjangianies-2027](https://github.com/gjangianies-2027/Gjangianies-2027/blob/main/README.md)
 - **Context:** Applied handbook and workflow prototype demonstrating structured guidance, operational handoffs, and exception routing.
 - **Access:** Protected demo—walkthrough or sanitized screenshots available on request (no credentials or internal secrets published here).
